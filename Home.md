@@ -1,4 +1,3 @@
-# Abstract
 
 ChemNumbering has been design to help chemistry student during the long process of thesis writing.
   

@@ -1,7 +1,7 @@
 
 **ChemNumbering** was designed to help chemists with the numbering of the molecules for thesis, articles and reviews.
   
-**ChemNumbering** is the equivalent for word of _ChemNum_in LaTex. The template will allow you to quickly number the molecule in your thesis by replacing the keyword \cmpd{'reference'} by its relative placement in the document.  
+**ChemNumbering** is the equivalent for word of _ChemNum_ in LaTex. The template will allow you to quickly number the molecule in your thesis by replacing the keyword \cmpd{'reference'} by its relative placement in the document.  
 
 **ChemNumbering** also allow multiple references.
 

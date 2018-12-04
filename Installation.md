@@ -12,4 +12,5 @@ Double click to open a new document with the ChemNumbering Ribbon.
 
 ## Warning:
 If the template document is moved, removed or renamed all documents created from this template will lose their reference to the template and the ChemNumbering ribbon will be removed.  
+
 However, as all information are stored within the document, you can easily use the method 1 to get the ribbon and then click to the desired button to return to the original reference. 

@@ -1,28 +1,28 @@
 # Use and misuse
 ## Use
-### Enter Reference
+### Insert a reference
 The use of ChemNumbering is pretty straight forward.  
-To add a reference type the keyword \cmpd and your reference in bracket. ex: \cmpd{trinitrotoluene}  
-To add multiple reference they must be separated by a comma. ex: \cmpd{TNT, DNT, MNT}  
+To add a reference, you start by typing the keyword \cmpd followed by your reference in brackets {} _ex: \cmpd{trinitrotoluene}_  
+To add multiple reference, they must be separated by a comma. _ex: \cmpd{TNT, DNT, MNT}_  
 To save you some time you can just click on the 'Insert Reference' button in the ChemNumbering ribbon. 
 
-### Reference to Number
+### Numbering
 Click the button 'Reference to Number'.
 The numbering will start from the beginning of the document. It macro will only search through the main body.  
-For each new reference a new number will be created.
+For each new reference, the previous number will be incremented by 1.
 For multiple references, the number will be sorted and combined if more than 2 consecutive numbers. ex: 1,3-5  
 All the numbers will be bold. 
 
-### Number to Reference
-Without a surprise click the button 'Number to Reference'
+### Return to the reference
+Without a surprise click the button 'Number to Reference'.
 
 ### CSV list
-If you wish to create a csv list of all the references associated with their number, tick the 'Create CSV List' checkbox
+If you wish to create a csv list of all references associated with their numbers, tick the 'Create CSV List' checkbox.
 
 ## Misuse
-ChemNumbering is case sensitive. Therefore \cmpd{EtOAc} will not give the same number as \cmpd{EtOac}.
+ChemNumbering is case sensitive. Therefore _\cmpd{EtOAc}_ will not give the same number as _\cmpd{EtOac}_.
   
-If you want to create a csv list to not saved document an error will be raised. However the reference will be converted to the number.  
+If you want to create a CSV list to an unsaved  word document, an error will be raised. However, all reference will be converted to their respective number.  
 
 You can't create more than 37000 unique references and the size of the reference should not exceed 200 characters. 
 

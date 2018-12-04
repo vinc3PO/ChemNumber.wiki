@@ -2,14 +2,21 @@
 ## Use
 ### Insert a reference
 The use of ChemNumbering is pretty straight forward.  
-To add a reference, you start by typing the keyword \cmpd followed by your reference in brackets {} _ex: \cmpd{trinitrotoluene}_  
-To add multiple reference, they must be separated by a comma. _ex: \cmpd{TNT, DNT, MNT}_  
+
+To add a reference, you start by typing the keyword \cmpd followed by your reference in brackets {}  
+ex: _\cmpd{trinitrotoluene}_  
+
+To add multiple reference, they must be separated by a comma.  
+ex: _\cmpd{TNT, DNT, MNT}_  
+
 To save you some time you can just click on the 'Insert Reference' button in the ChemNumbering ribbon. 
 
 ### Numbering
-Click the button 'Reference to Number'.
+Click the button 'Reference to Number'.  
+
 The numbering will start from the beginning of the document. It macro will only search through the main body.  
-For each new reference, the previous number will be incremented by 1.
+For each new reference, the previous number will be incremented by 1. 
+ 
 For multiple references, the number will be sorted and combined if more than 2 consecutive numbers. ex: 1,3-5  
 All the numbers will be bold. 
 

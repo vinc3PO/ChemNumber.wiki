@@ -5,4 +5,6 @@ Then instead of the number you type the reference in bracket \{ref}. The referen
 ![capture4](https://user-images.githubusercontent.com/44726655/51084684-7e839d80-172e-11e9-9808-3438622d6f0c.PNG)
 
 ### Step 2 - Save the scheme
-This not very complicated either. You need to save the scheme as a .CDXML file.
+This not very complicated either. You need to save the scheme as a .CDXML file.  
+![capture5](https://user-images.githubusercontent.com/44726655/51084908-2484d700-1732-11e9-937c-105e9542e3c2.PNG) 
+You **have to** save the scheme in a "scheme" folder where your word document is saved. 

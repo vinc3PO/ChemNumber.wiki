@@ -10,3 +10,7 @@ This not very complicated either. You need to save the scheme as a .CDXML file.
 ![capture5](https://user-images.githubusercontent.com/44726655/51084908-2484d700-1732-11e9-937c-105e9542e3c2.PNG)  
  
 You **have to** save the scheme in a "scheme" folder where your word document is saved. 
+
+![capture2](https://user-images.githubusercontent.com/44726655/51084968-e4722400-1732-11e9-9c0e-cc53487bbd70.PNG)
+
+### Step 3 - Insert the word document

@@ -1,5 +1,8 @@
 # How to modify references in ChemDraw schemes
 ### Step 1 - Draw the scheme
 This is the easy part. You draw the scheme the way you want to.  
-Then instead of the number you type the reference in bracket \{ref}. The reference name should be the same as the one in the text.  
-![Ref in Scheme](C:\Users\Amelie\Desktop\Vincent\numbering-exp\ChemNumbering_test\images\Capture4.PNG)
+Then instead of the number you type the reference in bracket \{ref}. The reference name should be the same as the one in the text (see below).  
+![capture4](https://user-images.githubusercontent.com/44726655/51084684-7e839d80-172e-11e9-9808-3438622d6f0c.PNG)
+
+### Step 2 - Save the scheme
+This not very complicated either. You need to save the scheme as a .CDXML file.

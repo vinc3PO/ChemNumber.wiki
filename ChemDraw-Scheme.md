@@ -13,4 +13,18 @@ You **have to** save the scheme in a "scheme" folder where your word document is
 
 ![capture2](https://user-images.githubusercontent.com/44726655/51084968-e4722400-1732-11e9-9c0e-cc53487bbd70.PNG)
 
-### Step 3 - Insert the word document
+### Step 3 - Insert the word document 
+The idea is to insert the CDXML document as an linked OLE object. 
+Hopefully I have created an easy way to do that. Just click the "insert scheme" button and choose the scheme.  
+
+![capture1](https://user-images.githubusercontent.com/44726655/51085018-9b6e9f80-1733-11e9-9fd0-469036ea5bf8.PNG)
+
+### Step 4 - Update Scheme
+This should be the last thing you will do. A backup of your scheme will created of your not numbered scheme in case of emergency.  
+Well that is an easy one. First create a CSV list of the reference. Then click the button "update Scheme" and choose the corresponding reference database. 
+Because the update of linked document is not automatic in word, you then will have to do 'ctl'+'A' to select everything and then 'F9'.
+Et voila!
+
+##  Things to be careful.
+* Because the scheme are linked to actual local files and word does not do relative path, the main file and scheme folder are locked in one location. 
+

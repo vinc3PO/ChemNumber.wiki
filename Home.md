@@ -6,3 +6,4 @@
 **ChemNumbering** also allow multiple references.
 
 **ChemNumbering** is a template document that store information within the document property meaning that the document will be saved as normal docx file and not macro-enabled document making it easier to share with co-workers/supervisors.
+
